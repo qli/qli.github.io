@@ -10,9 +10,10 @@ You can also find the full list of my articles on my [Google Scholar](https://sc
 
 Selected Publications
 ------
-`*` Corresponding author 
-- **Li Q**`*`, Hu, K., Wang, J., et al. 2026. Genome-wide signatures and ecological strategies show the adaptation of an alpine *Rhododendron* across elevations. *Molecular Ecology*, 35(18): e70542. [Link](https://doi.org/10.1111/mec.70542)
-- Shen, Q., He, N., Kang, Y., Wang, F., Lu, J., **Li Q**`*`. 2026. Multidimensional floral disparity in *Rhododendron*: Evolutionary constraints and environmental filtering in a generalized pollination system. *Plant Diversity*, *in press*. [Link](https://doi.org/10.1016/j.pld.2026.07.003)
+`*` Corresponding author
+- Zhang, Y., S Huang, M Lu, **Q Li**, F He, CH Hao`*`. 2026. Multivariate Coevolution Shapes Life-History Strategies Across Amniotes. *Ecology Letters*, accepted.
+- **Li Q**`*`, K Hu, J Wang, et al. 2026. Genome-wide signatures and ecological strategies show the adaptation of an alpine *Rhododendron* across elevations. *Molecular Ecology*, 35(18): e70542. [Link](https://doi.org/10.1111/mec.70542)
+- Shen, Q., N He, Y Kang, F Wang, J Lu, **Li Q**`*`. 2026. Multidimensional floral disparity in *Rhododendron*: Evolutionary constraints and environmental filtering in a generalized pollination system. *Plant Diversity*, *in press*. [Link](https://doi.org/10.1016/j.pld.2026.07.003)
 - Wang J, ..., **Q Li**, J Liu. 2025. Recurrent hybridisations during diversification of one Rhododendron species complex. *Molecular Ecology*, 34(21): e70046. [Link](https://doi.org/10.1111/mec.70046)
 - Lyu ZT, ZC Zeng, H Wan, **Q Li**, et al. 2024. Contrasting nidification behaviors facilitate diversification and colonization of the Music frogs under a changing paleoclimate. *Communications Biology*, 7(1): 638.
 - **Li Q**, D Chen, S Wang`*`. 2023. Character displacement of egg colors during tinamou speciation. *Evolution*, 77(8): 1874–1881. [Link](https://doi.org/10.1093/evolut/qpad085)
